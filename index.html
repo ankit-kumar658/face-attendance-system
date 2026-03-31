@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Face Recognition Attendance System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- FACE API LIBRARY -->
+<script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+
+<!-- YOUR SCRIPT -->
+<script defer src="script.js"></script>
+
+</head>
+
+<body>
+
+<h2>Face Recognition Attendance System</h2>
+
+<div class="container">
+  <video id="video" autoplay muted></video>
+</div>
+<h2>Attendance</h2>
+<h3 id="count">Total Present: 0</h3>
+<table border="1" id="attendanceTable">
+<tr>
+<th>Name</th>
+<th>Date</th>
+<th>Time</th>
+</tr>
+</table>
+<button onclick="downloadCSV()">Download Attendance CSV</button>
+<button onclick="clearAttendance()">Clear Attendance</button>
+</body>
+</html>

@@ -1,0 +1,35 @@
+body{
+  text-align:center;
+  font-family:Arial;
+}
+
+.container{
+  position:relative;
+  display:inline-block;
+}
+
+video{
+  width:720px;
+  height:560px;
+}
+
+canvas{
+  position:absolute;
+  top:0;
+  left:0;
+}
+table{
+  border-collapse:collapse;
+  margin-top:20px;
+}
+
+th, td{
+  padding:10px 20px;
+}
+
+button{
+  margin-top:15px;
+  padding:10px 20px;
+  font-size:16px;
+  cursor:pointer;
+}
